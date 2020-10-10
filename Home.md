@@ -6,9 +6,7 @@ A manager-application configuration is now the long term goal for this board. Th
 
 [Gravimetric]: https://github.com/epccs/Gravimetric/
 
-The MacGyver board will eventually use an AVR128DB32 as the manager and an AVR128DA28 as the application. The manager will be programmed with the IOFF buffer interface like first verified on ^1 (^0 never built), while the multidrop application chips will be programed by commands through the management network. The management network is a half-duplex (out of band) serial that ties all the managers together so they can share there state.
-
-For example, point to point bootload mode, well actually, it will be a point to point UPDI mode, I guess since there is no bootloader. Also, host to multi-point, host to a point, debugger to a point. It should be quite flexible if the manager firmware can be crafted. 
+The MacGyver board will eventually use an AVR128DB32 as the manager and an AVR128DA28 as the application. The manager will be programmed with the IOFF buffer interface like first verified on ^1 (^0 never built), while the multidrop application chips will be programed by commands through the management network. The management network is a half-duplex (out of band) serial that ties all the managers together so they can share there state. For example, point to point bootload mode, well actually, it will be a point to point UPDI mode, I guess since there is no bootloader. Also, host to multi-point, host to a point, debugger to a point. It should be quite flexible if the manager firmware can be crafted. 
 
 I would look at the [Gravimetric_sch] board for the big overview, but this board [MacGyver_sch] for the UPDI interface details. 
 
