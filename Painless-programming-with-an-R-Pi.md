@@ -1,0 +1,1 @@
+A Raspberry Pi should plugin and directly program the manager, and then it can program the multi-drop network with Makefile commands. The Makefiles will be run from each software folder in my examples, but that is easy to script if full automation was desired for deployment.
