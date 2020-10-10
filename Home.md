@@ -1,6 +1,6 @@
 I should try the Wiki; they say it is the first thing people look at; hmm... well, I have never looked at a GitHub Wiki, so I need to secure my qualification (of being a person) quickly.
 
-The MacGyver board is a test setup. I had no previous experience with the AVRs that get programmed over the UPDI interface. It started as an m4809 board, but rumors of the DA's were already at hand. I was mostly trying to understand how an m328pb as manager (multidrop bootload, and other tasks) could interact with an application while the DA rumors turned into reality. I then switched over to a DA part, fixed some errors, and ordered a few boards. There are always errors in the first layout, but I have to step away for a while to see them, or build the board and discover them the painful way.
+The MacGyver board is a test setup. I had no previous experience with the AVRs that get programmed over the UPDI interface. It started as an m4809 board, but rumors of the DA's were already at hand. At the time I was mostly trying to understand how an m328pb as manager (multidrop bootload, and other tasks) could interact with an application while the DA rumors turned into reality. I then switched over to a DA part, fixed some errors, and ordered a few boards. There are always errors in the first layout, but I have to step away for a while to see them, or build the board and discover them the painful way.
 
 A manager-application configuration is now the long term goal for this board. The [Gravimetric] board is the idea I am going for.
 
